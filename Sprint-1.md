@@ -1,4 +1,5 @@
 As a team, we discussed and completed diagrams to determine page layout and database needs
+Completed and presented first demo of these features on 11/4/21
 Held weekly Tuesday meetings at 4p
 
 Nusrat
